@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+*.npy
+*.npz
+*.png
+*.blend*
+*.mp4
+*.wav
+*.csv
+*.json
+output/
+demo/
+.env*

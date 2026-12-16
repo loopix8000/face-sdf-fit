@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-sdf-fit"
+version = "0.1.0"
+description = "Measure toon face shadows across light angles and fit directional SDF textures"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "Pillow>=9.2"]
+
+[project.scripts]
+face-sdf-fit = "face_sdf_fit.__main__:main"
+
+[tool.setuptools]
+packages = ["face_sdf_fit"]
